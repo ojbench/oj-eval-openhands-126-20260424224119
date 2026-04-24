@@ -1,0 +1,5 @@
+game_of_life
+main.cpp
+output*.txt
+*.o
+*.out
